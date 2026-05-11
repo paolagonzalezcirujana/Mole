@@ -53,6 +53,22 @@ show_touchid_help() {
     echo "If no command is provided, an interactive menu is shown."
 }
 
+show_dupes_help() {
+    echo "Usage: mo dupes [PATH] [OPTIONS]"
+    echo ""
+    echo "Find and remove duplicate files."
+    echo ""
+    echo "Options:"
+    echo "  --depth N              Limit recursion depth (default: unlimited)"
+    echo "  --min-size N           Ignore files smaller than N bytes (default: 1024)"
+    echo "  --dry-run, -n          Scan and report, no deletions"
+    echo "  --json                 Output results as JSON for scripting"
+    echo "  --auto-keep STRATEGY   Non-interactive mode: newest, oldest, largest, smallest"
+    echo "  --force                Allow running as root"
+    echo "  --debug                Show detailed operation logs"
+    echo "  -h, --help             Show this help message"
+}
+
 show_uninstall_help() {
     echo "Usage: mo uninstall [OPTIONS] [APP_NAME ...]"
     echo ""
